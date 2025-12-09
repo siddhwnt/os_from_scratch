@@ -16,7 +16,7 @@ puts:
 .loop:
     lodsb
     or al, al       ; loads next char in al
-    jz .done        ; verfy if next char is null?
+    jz .done        ; verfy if next char is null
     
 
     mov ah, 0x0e    ; call bios interrupt
